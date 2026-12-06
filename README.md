@@ -2,8 +2,6 @@
 
 Aplikasi desktop **Kamus Dwibahasa Indonesia ⇄ Inggris** bertema **The Programmer's Nightmare** yang dibangun menggunakan **C++17**, **SDL2**, dan **Dear ImGui**. Struktur data utama adalah **Hashmap** yang diimplementasikan from scratch: `Hashmap` memiliki `root: Node`, dan setiap `Node` menyimpan `key`, `value`, `left`, `right`, `parent`, serta `red`.
 
-> Catatan: Hashmap di sini memakai Node bergaya Red-Black Tree (bukan `std::unordered_map`). Operasi `add`, `remove`, `rotateToLeft`, dan `rotateToRight` dilengkapi algoritma penyeimbang Red-Black Tree (recoloring + rotasi) agar kompleksitas tetap `O(log n)`.
-
 ---
 
 ## Fitur Utama
