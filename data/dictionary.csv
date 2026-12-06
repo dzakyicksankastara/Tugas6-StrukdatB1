@@ -1,0 +1,33 @@
+# Kamus Grup 1 - The Programmer's Nightmare
+# Format: id|indonesia|english|kategori|deskripsi
+# Baris diawali '#' diabaikan. Semua teks sengaja ASCII agar font ImGui aman.
+
+1|kesalahan segmen|segmentation fault|Memori|Program mengakses alamat memori yang tidak seharusnya sehingga proses dihentikan sistem.
+2|kebocoran memori|memory leak|Memori|Memori yang dialokasikan tidak pernah dilepas, jadi konsumsi memori terus bertambah.
+3|konflik penggabungan|merge conflict|Kontrol Versi|Perubahan pada baris yang sama bertabrakan ketika dua cabang digabungkan.
+4|perulangan tak hingga|infinite loop|Kontrol Alur|Loop tidak pernah berhenti karena kondisi keluar tidak pernah terpenuhi.
+5|kode spageti|spaghetti code|Kualitas Kode|Kode yang alur logikanya kusut dan sulit dilacak seperti mie spageti.
+6|penelusuran bug|debugging|Kualitas Kode|Proses mencari dan memperbaiki kesalahan pada programsampai perilakunya benar.
+7|kompilator|compiler|Toolchain|Program yang menerjemahkan kode sumber menjadi kode mesin atau bytecode.
+8|waktu jalan|runtime|Toolchain|Periode ketika program sedang dieksekusi, setelah kompilasi selesai.
+9|produksi|production|Deployment|Lingkungan tempat aplikasi dipakai pengguna nyata, bukan lagi tahap pengembangan.
+10|penerapan|deployment|Deployment|Proses memasang versi aplikasi baru ke server atau lingkungan produksi.
+11|basis data|database|Data|Kumpulan data terstruktur yang disimpan dan diakses secara teratur.
+12|rekursi|recursion|Algoritma|Fungsi yang memanggil dirinya sendiri sampai mencapai kondisi dasar.
+13|penunjuk|pointer|Memori|Variabel yang menyimpan alamat memori dari nilai lain.
+14|pengumpulan sampah|garbage collection|Memori|Mekanisme otomatis yang membebaskan memori yang tidak lagi dipakai.
+15|luapan tumpukan|stack overflow|Memori|Kondisi saat call stack melebihi kapasitas, biasanya karena rekursi tanpa henti.
+16|kontrol versi|version control|Kontrol Versi|Sistem yang mencatat perubahan kode agar riwayat dapat dilacak dan dikembalikan.
+17|algoritma|algorithm|Algoritma|Langkah-langkah terurut dan pasti untuk menyelesaikan suatu masalah.
+18|kutu perangkat lunak|software bug|Kualitas Kode|Kesalahan pada kode yang membuat program berperilaku tidak sesuai harapan.
+19|komit|commit|Kontrol Versi|Catatan permanen dari sekumpulan perubahan pada sistem kontrol versi.
+20|host lokal|localhost|Jaringan|Nama host yang merujuk ke komputer sendiri melalui alamat loopback.
+21|kesalahan sintaks|syntax error|Toolchain|Kesalahan tata bahasa dalam kode sehingga program tidak dapat dikompilasi.
+22|kerangka kerja|framework|Arsitektur|Kerangka perangkat lunak yang menyediakan struktur dan fitur siap pakai.
+23|cadangan|backup|Data|Salinan data yang dibuat agar bisa dipulihkan saat data asli rusak.
+24|lebar pita|bandwidth|Jaringan|Kapasitas maksimum data yang dapat dikirim melalui jaringan per satuan waktu.
+25|kutu program|bug|Kualitas Kode|Kesalahan atau cacat dalam kode program yang menyebabkan perilaku tidak terduga.
+26|kuki|cookie|Jaringan|Berkas data kecil yang disimpan oleh peramban web untuk mengingat sesi dan preferensi pengguna.
+27|pengelabuan|phishing|Keamanan|Upaya penipuan digital dengan menyamar sebagai pihak tepercaya untuk mencuri data sensitif.
+28|tembok api|firewall|Keamanan|Sistem keamanan jaringan yang memantau dan menyaring lalu lintas data berdasarkan aturan keamanan.
+29|spam|spam|Jaringan|Pesan elektronik sampah atau iklan yang dikirimkan secara massal dan bertubi-tubi tanpa diminta.
