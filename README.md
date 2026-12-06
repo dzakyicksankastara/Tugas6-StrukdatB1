@@ -1,8 +1,8 @@
 # The Programmer's Nightmare — Kamus Hash (Strukdat B1)
 
-Aplikasi desktop **Kamus Dwibahasa Indonesia ⇄ Inggris** bertema **The Programmer's Nightmare** yang dibangun menggunakan **C++17**, **SDL2**, dan **Dear ImGui**. Struktur data utama adalah **Hashmap** yang diimplementasikan from scratch mengikuti materi **`9 Hashmap.pdf`**: `Hashmap` memiliki `root: Node`, dan setiap `Node` menyimpan `key`, `value`, `left`, `right`, `parent`, serta `red`.
+Aplikasi desktop **Kamus Dwibahasa Indonesia ⇄ Inggris** bertema **The Programmer's Nightmare** yang dibangun menggunakan **C++17**, **SDL2**, dan **Dear ImGui**. Struktur data utama adalah **Hashmap** yang diimplementasikan from scratch: `Hashmap` memiliki `root: Node`, dan setiap `Node` menyimpan `key`, `value`, `left`, `right`, `parent`, serta `red`.
 
-> Catatan: materi Hashmap memakai Node bergaya Red-Black Tree (bukan `std::unordered_map`). Karena itu operasi `add`, `remove`, `rotateToLeft`, dan `rotateToRight` mengikuti algoritma pada materi tersebut. File `8 Red-Black Tree.pdf` hanya menjadi referensi algoritma penyeimbang.
+> Catatan: Hashmap di sini memakai Node bergaya Red-Black Tree (bukan `std::unordered_map`). Operasi `add`, `remove`, `rotateToLeft`, dan `rotateToRight` dilengkapi algoritma penyeimbang Red-Black Tree (recoloring + rotasi) agar kompleksitas tetap `O(log n)`.
 
 ---
 
@@ -44,7 +44,7 @@ Aplikasi desktop **Kamus Dwibahasa Indonesia ⇄ Inggris** bertema **The Program
 ## Struktur Proyek
 
 ```text
-Strukdat-kel-1/
+Tugas6-StrukdatB1/
 ├── assets/
 │   ├── bg.jpg
 │   └── backgrounds/
@@ -88,7 +88,7 @@ Strukdat-kel-1/
 
 ### Menggunakan `make`
 ```bash
-# Build aplikasi Kamus Hash
+# Build aplikasi Kamus Hash (hasil: bin/kamus_app)
 make
 
 # Build dan langsung jalankan
@@ -124,7 +124,7 @@ Jika muncul error `0xc0000139` (`STATUS_ENTRYPOINT_NOT_FOUND`):
 ## Detail Implementasi Hashmap
 
 - **Class utama**: `Hashmap` dengan `root: Node`.
-- **Node**: `key`, `value`, `left`, `right`, `parent`, `red` (sesuai UML `9 Hashmap.pdf`).
+- **Node**: `key`, `value`, `left`, `right`, `parent`, `red`.
 - **Operasi**: `add`, `remove`, `rotateToLeft`, `rotateToRight`.
 - **Penyeimbangan**: BST insert/delete dilanjutkan fix-up Red-Black (recoloring + rotasi).
 - **Kompleksitas**: add/search/remove `O(log n)`.
